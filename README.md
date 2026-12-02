@@ -1,4 +1,11 @@
 Diabetes 130-US Hospitals – Machine Learning Project
+
+Team Members
+1. Mayar Mohamed Gamal
+2. Mai Ahmed Mogahed
+3. Nourhan Abdelkarim Shaban
+
+  
 1. Project Overview
 This project applies Machine Learning techniques to the Diabetes 130-US Hospitals dataset to analyze patient records and discover useful patterns.
 The project includes three Machine Learning tasks:
